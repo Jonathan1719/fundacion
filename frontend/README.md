@@ -1,16 +1,16 @@
-# Frontend
+# Fundación Alas de Colibrí
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.0.0.
+Aplicación web de la Fundación Alas de Colibrí, desarrollada con Angular.
 
 ## Development server
 
 To start a local development server, run:
 
 ```bash
-ng serve
+npm start
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Abre `http://localhost:4300/` en el navegador. La aplicación se recarga automáticamente al modificar los archivos fuente.
 
 ## Code scaffolding
 
